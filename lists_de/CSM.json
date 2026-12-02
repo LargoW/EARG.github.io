@@ -1317,7 +1317,7 @@
         ]
       },
       {
-        "name": "Basilisk der Iron Krieger",
+        "name": "Basilisk der Iron Warrior",
         "type": "AV",
         "speed": 20,
         "armour": 5,
@@ -1331,7 +1331,7 @@
         ]
       },
       {
-        "name": "Greif der Iron Krieger",
+        "name": "Greif der Iron Warrior",
         "type": "AV",
         "speed": 30,
         "armour": 6,
